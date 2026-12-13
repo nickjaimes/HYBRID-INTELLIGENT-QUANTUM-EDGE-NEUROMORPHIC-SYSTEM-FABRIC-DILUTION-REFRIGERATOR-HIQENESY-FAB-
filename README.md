@@ -505,3 +505,12 @@ HIQENESY Quantum Systems Inc.
 ⚠️ Important Notice: HIQENESY-FAB requires specialized cryogenic infrastructure. The software components can be run in simulation mode, but full system operation requires our proprietary hardware platform.
 
 "The future of computing isn't quantum OR classical—it's quantum AND classical AND neuromorphic." - HIQENESY Team
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. ARCHITECTURAL OVERVIEW`
+2. `2. TECHNICAL SPECIFICATIONS`
+3. `3. TECHNICAL IMPLEMENTATION`
+4. `4. COMPREHENSIVE WHITEPAPER`
